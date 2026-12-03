@@ -1,0 +1,86 @@
+.workspace{max-width:1000px;margin:auto;padding:40px 20px 80px}
+.workspace h1{font-size:30px}
+.workspace h2{margin-top:0}
+.workspace section{border:1px solid #d5e0ee;border-radius:10px;padding:24px;margin-top:24px}
+.workspace p{line-height:1.5}
+.workspace-notice,.workspace-error,.workspace-success{padding:12px;border-radius:6px}
+.workspace-notice{background:#fff5d6;color:#604600}
+.workspace-error{background:#fff0f0;color:#982222}
+.workspace-success{background:#e8f7ed;color:#165b30}
+.workspace label:not(.check){display:block;font-weight:700;margin:12px 0 5px}
+.workspace input:not([type=checkbox]),.workspace select{width:100%;max-width:450px;padding:10px;border:1px solid #aebed0;border-radius:5px;font:inherit;color:inherit;background:white}
+.workspace input:focus,.workspace select:focus,.workspace button:focus{outline:2px solid #1765dc;outline-offset:2px}
+.workspace button{background:#1455bd;color:#fff;border:0;border-radius:5px;padding:10px 15px;cursor:pointer;margin-top:12px}
+.workspace button.danger{background:#9e2525}
+.workspace-actions{display:flex;gap:12px}
+.record-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 20px}
+.record-form .workspace-actions{grid-column:1/-1}
+.account-row{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:12px 0;overflow-wrap:anywhere}
+.account-row select{max-width:200px}
+.check{display:block;margin:12px 0}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.doctor-workspace{max-width:1180px;padding-top:48px}
+.doctor-heading{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:32px 36px;border-radius:14px;background:linear-gradient(120deg,#0c2e60,#175fba);color:#fff}
+.doctor-eyebrow{display:block;color:#1765dc;font-size:10px;font-weight:700;letter-spacing:1.5px}
+.doctor-heading .doctor-eyebrow{color:#b5d4ff}
+.doctor-heading h1{font:800 clamp(27px,3vw,34px)/1.2 'Manrope',sans-serif;letter-spacing:-.7px;margin:10px 0}
+.doctor-heading p{color:#d8e8ff;font-size:14px;margin:0}
+.doctor-account{display:flex;align-items:center;gap:12px;min-width:0;padding:12px 16px;border:1px solid #ffffff3d;border-radius:10px;background:#ffffff16}
+.doctor-avatar{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:50%;background:#fff;color:#1659af;font-size:12px;font-weight:700}
+.doctor-account b,.doctor-account small{display:block}
+.doctor-account b{font-size:13px}
+.doctor-account small{max-width:230px;color:#d8e8ff;font-size:12px;overflow-wrap:anywhere;margin-top:3px}
+.doctor-workspace .workspace-notice{margin:20px 0;font-size:13px}
+.doctor-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.doctor-stat{padding:21px 24px;border:1px solid #e1eaf5;border-radius:10px;background:#fff;box-shadow:0 6px 20px #18396508}
+.doctor-stat span,.doctor-stat strong,.doctor-stat small{display:block}
+.doctor-stat span{font-size:13px;color:#536986;font-weight:700}
+.doctor-stat strong{font:800 30px 'Manrope',sans-serif;color:#1455bd;margin:8px 0 3px}
+.doctor-stat small{font-size:12px;color:#718199;line-height:1.5}
+.doctor-workspace .doctor-records{padding:28px 30px;border-color:#e1eaf5;box-shadow:0 6px 20px #18396508}
+.doctor-section-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;margin-bottom:22px}
+.doctor-section-heading h2{font:700 22px 'Manrope',sans-serif;margin:8px 0 5px}
+.doctor-section-heading p{font-size:13px;color:#64758d;margin:0}
+.doctor-section-badge{flex:none;padding:7px 10px;border-radius:20px;background:#eaf2ff;color:#1761ce;font-size:11px;font-weight:700}
+.doctor-empty{text-align:center;padding:32px 20px;border:1px dashed #cbd9ea;border-radius:9px;background:#f8fbff}
+.doctor-empty-icon{display:grid;place-items:center;width:42px;height:42px;margin:0 auto 12px;border-radius:50%;background:#e5f0ff;color:#1765dc;font-size:26px}
+.doctor-empty h3{font:700 16px 'Manrope',sans-serif;margin:0 0 6px}
+.doctor-empty p{max-width:420px;margin:0 auto;color:#64758d;font-size:13px}
+.doctor-record-status{font-size:13px;color:#536986}
+@media(max-width:700px){.doctor-heading{align-items:flex-start;flex-direction:column;padding:26px}.doctor-account{max-width:100%}.doctor-overview{grid-template-columns:1fr}.doctor-section-heading{flex-direction:column}.doctor-workspace .doctor-records{padding:22px}}
+
+.patient-workspace{max-width:1180px;padding-top:48px}
+.patient-heading{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:32px 36px;border-radius:14px;background:linear-gradient(120deg,#0c2e60,#175fba);color:#fff}
+.patient-heading h1{font:800 clamp(27px,3vw,34px)/1.2 'Manrope',sans-serif;letter-spacing:-.7px;margin:10px 0}
+.patient-heading p{color:#d8e8ff;font-size:14px;margin:0}
+.patient-eyebrow{display:block;color:#1765dc;font-size:10px;font-weight:700;letter-spacing:1.5px}
+.patient-heading .patient-eyebrow{color:#b5d4ff}
+.patient-readonly{flex:none;padding:8px 12px;border:1px solid #ffffff5c;border-radius:20px;font-size:12px;font-weight:700}
+.patient-workspace .workspace-notice{margin:20px 0;font-size:13px}
+.patient-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;align-items:start}
+.patient-main{min-width:0}
+.patient-workspace .patient-record,.patient-updates section,.patient-workspace .patient-ai{border-color:#e1eaf5;box-shadow:0 6px 20px #18396508}
+.patient-workspace .patient-record{padding:28px 30px}
+.patient-section-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.patient-section-heading h2,.patient-updates h2{font:700 20px 'Manrope',sans-serif;margin:8px 0}
+.patient-section-heading p,.patient-updates p{font-size:13px;color:#64758d;margin:0}
+.patient-date{flex:none;color:#64758d;font-size:12px}
+.patient-record-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 0}
+.patient-record-grid div{padding:16px;border:1px solid #e8eef6;border-radius:8px;background:#f8fbff;min-width:0}
+.patient-record-grid dt{color:#64758d;font-size:12px;font-weight:700}
+.patient-record-grid dd{margin:8px 0 0;font-size:16px;font-weight:700;overflow-wrap:anywhere}
+.doctor-patient-list{padding-left:20px;color:#294365;line-height:1.8;overflow-wrap:anywhere}
+.doctor-record-hint{color:#64758d;font-size:13px}
+.patient-empty{margin:24px 0 0;padding:20px;border:1px dashed #cbd9ea;border-radius:8px;background:#f8fbff;color:#536986;font-size:13px}
+.patient-updates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.patient-updates section{margin-top:16px;padding:24px}
+.patient-updates h3{font:700 14px 'Manrope',sans-serif;margin:12px 0 6px}
+.patient-updates .patient-update-date{margin-top:12px;color:#536986;font-size:12px}
+.patient-demo-label{display:inline-block;margin:4px 0 12px;padding:6px 9px;border-radius:5px;background:#eaf2ff;color:#1455bd;font-size:11px;font-weight:700}
+.patient-ai{background:#f8fbff}
+.patient-ai h2{font:700 20px 'Manrope',sans-serif;margin:8px 0}
+.patient-ai p{color:#536986;font-size:13px;line-height:1.6}
+@media(max-width:900px){.patient-layout{grid-template-columns:1fr}.patient-workspace .patient-ai{margin-top:0}}
+@media(max-width:700px){.patient-heading,.patient-section-heading{align-items:flex-start;flex-direction:column}.patient-heading{padding:26px}.patient-record-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.patient-updates{grid-template-columns:1fr;gap:0}.patient-workspace .patient-record{padding:22px}}
+@media(max-width:360px){.patient-record-grid{grid-template-columns:1fr}}
